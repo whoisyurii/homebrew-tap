@@ -6,12 +6,12 @@ class Microtaskrr < Formula
 
   on_arm do
     url "https://github.com/whoisyurii/microtaskrr/releases/download/v0.1.0/microtaskrr-aarch64-apple-darwin"
-    sha256 "980f6dd4c471701d6c458371120f594c14939a35df8146c48d4509d53ea03e04"
+    sha256 "2592559d717d4063d290fe0b348faaa3ee60f220973548965024a24241329a82"
   end
 
   on_intel do
     url "https://github.com/whoisyurii/microtaskrr/releases/download/v0.1.0/microtaskrr-x86_64-apple-darwin"
-    sha256 "PLACEHOLDER"
+    sha256 "45d9413dcf5ae46d3259b6e461b4fc7a235485158d5a782f1d0dc09463ae7cff"
   end
 
   def install
